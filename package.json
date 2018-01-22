@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@types/core-js": "^0.9.41",
-    "@types/jasmine": "^2.5.38",
+    "@types/jasmine": "^2.8.5",
     "grunt": "^1.0.1",
     "grunt-autoprefixer": "^3.0.4",
     "grunt-babel": "^7.0.0",
@@ -67,7 +67,7 @@
   },
   "scripts": {
     "lint": "npm run tslint \"src/**/*.ts\"",
-    "start": "grunt browserSync",
+    "start": "node init && grunt browserSync",
     "test": "npm run lint && karma start karma.conf.js --single-run",
     "tslint": "tslint",
     "watch:test": "karma start karma.conf.js"
