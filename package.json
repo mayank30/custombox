@@ -19,7 +19,7 @@
     "fullscreen-api-polyfill": "^1.1.2"
   },
   "devDependencies": {
-    "@types/core-js": "^0.9.41",
+    "@types/core-js": "^0.9.46",
     "@types/jasmine": "^2.5.38",
     "grunt": "^1.0.1",
     "grunt-autoprefixer": "^3.0.4",
@@ -67,7 +67,7 @@
   },
   "scripts": {
     "lint": "npm run tslint \"src/**/*.ts\"",
-    "start": "grunt browserSync",
+    "start": "node init && grunt browserSync",
     "test": "npm run lint && karma start karma.conf.js --single-run",
     "tslint": "tslint",
     "watch:test": "karma start karma.conf.js"
